@@ -1,0 +1,5 @@
+include CHANGELOG.md CONTRIBUTING.md
+include docs/format.md docs/hinge.svg
+include examples/hinge/reference.py examples/hinge/poses.json examples/hinge/spec.json examples/hinge/sweep.csv
+include examples/hinge/tables/bodies.csv examples/hinge/tables/joints.csv examples/hinge/tables/muscles.csv
+include tests/test_conversion.py

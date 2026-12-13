@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="346" viewBox="0 0 900 346" role="img" aria-labelledby="title desc">
+  <title id="title">The synthetic hinge at zero angle</title>
+  <desc id="desc">A cable connects a fixed point 80 millimetres above the pivot to the tip of a horizontal 60 millimetre lever. Its length is 100 millimetres and its signed moment arm is positive 48 millimetres.</desc>
+  <rect width="900" height="346" rx="14" fill="#f4f7fa"/>
+  <g font-family="system-ui, sans-serif" fill="#15344b">
+    <path d="M132 68V268" stroke="#97aebe" stroke-width="2" stroke-dasharray="5 5"/>
+    <path d="M132 268H282" stroke="#15344b" stroke-width="11" stroke-linecap="round"/>
+    <path d="M132 68L282 268" stroke="#06796f" stroke-width="5" stroke-linecap="round"/>
+    <path d="M132 268L228 196" stroke="#bd5017" stroke-width="3" stroke-dasharray="6 4"/>
+    <path d="M218.4 203.2l7.2 9.6 9.6-7.2" stroke="#bd5017" fill="none" stroke-width="2"/>
+    <circle cx="132" cy="268" r="9" fill="white" stroke="#15344b" stroke-width="4"/>
+    <circle cx="282" cy="268" r="7" fill="#06796f"/>
+    <circle cx="132" cy="68" r="7" fill="#06796f"/>
+    <path d="M299 268A167 167 0 0 0 282 194" fill="none" stroke="#506879" stroke-width="2"/>
+    <path d="M275 182L277 202L289 195Z" fill="#506879"/>
+    <g font-size="16">
+      <text x="132" y="43" text-anchor="middle">Fixed anchor</text>
+      <text x="116" y="170" text-anchor="end">80 mm</text>
+      <text x="207" y="302" text-anchor="middle">60 mm</text>
+      <text x="110" y="274" text-anchor="end">Pivot</text>
+      <text x="303" y="197">+q</text>
+      <text x="225" y="157" transform="rotate(53.13 225 157)" text-anchor="middle" fill="#06796f">Cable</text>
+      <text x="169" y="224" transform="rotate(-36.87 169 224)" text-anchor="middle" fill="#a44010">Arm</text>
+    </g>
+    <path d="M385 42V304" stroke="#c5d3db"/>
+    <text x="430" y="65" font-size="15" font-weight="700" letter-spacing="2" fill="#506879">SYNTHETIC HINGE</text>
+    <text x="430" y="109" font-size="30" font-weight="700">At the neutral pose</text>
+    <g font-size="20">
+      <text x="430" y="166" fill="#06796f">Cable length</text>
+      <text x="847" y="166" text-anchor="end" fill="#06796f" font-weight="700">100 mm</text>
+      <path d="M430 185H847" stroke="#c5d3db"/>
+      <text x="430" y="221" fill="#a44010">Signed moment arm</text>
+      <text x="847" y="221" text-anchor="end" fill="#a44010" font-weight="700">+48 mm</text>
+    </g>
+    <text x="430" y="270" font-size="17">Positive rotation shortens the cable.</text>
+    <text x="430" y="297" font-size="17">The signed arm equals −dL/dq.</text>
+  </g>
+</svg>

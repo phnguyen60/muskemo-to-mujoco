@@ -1,0 +1,36 @@
+name: Converter checks
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Check release file list
+        run: python scripts/check_release.py
+      - name: Build and install wheel
+        run: |
+          python -m pip install build
+          python -m build
+          python -m pip install dist/*.whl
+          python -m pip check
+      - name: Run tests against the installed package
+        run: python -m unittest discover -s tests -v
+      - name: Run the documented example
+        run: |
+          muskemo-to-mujoco --tables examples/hinge/tables \
+            --spec examples/hinge/spec.json \
+            --reference pull bend examples/hinge/sweep.csv \
+            --poses examples/hinge/poses.json --out runs/hinge

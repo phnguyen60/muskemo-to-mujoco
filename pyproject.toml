@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "muskemo-to-mujoco"
+dynamic = ["version"]
+description = "Convert MuSkeMo component tables into MJCF and check tendon geometry in MuJoCo"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["numpy>=1.26,<3", "mujoco==3.4.0"]
+keywords = ["biomechanics", "muskemo", "mujoco", "mjcf", "simulation"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering",
+]
+
+[project.scripts]
+muskemo-to-mujoco = "muskemo_to_mujoco.cli:main"
+
+[tool.setuptools]
+packages = ["muskemo_to_mujoco"]
+package-dir = {"" = "src"}
+include-package-data = false
+
+[tool.setuptools.dynamic]
+version = {attr = "muskemo_to_mujoco.__version__"}
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

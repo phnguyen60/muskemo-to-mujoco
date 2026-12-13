@@ -1,0 +1,15 @@
+{
+  "name": "Synthetic planar lever",
+  "assumptions": "Fictional SI parameters, fixed base and one unloaded hinge in zero gravity.",
+  "limits": {"bend": [-0.25, 0.25]},
+  "damping": {"bend": 0.01},
+  "expect_owners": {"pull": ["base", "lever"]},
+  "actuators": {
+    "pull": {
+      "source": "table",
+      "range": [0.75, 1.25],
+      "evidence": "Synthetic cable geometry and actuator parameters for a sign check."
+    }
+  },
+  "pulses": {"pull": ["bend", 1]}
+}
